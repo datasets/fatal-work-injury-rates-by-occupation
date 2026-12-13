@@ -1,0 +1,184 @@
+{
+  "name": "fatal-work-injury-rates-by-occupation",
+  "title": "US fatal work injury rates by occupation, 2006–2024",
+  "description": "Loggers, fishers and roofers are the most likely Americans to be killed at work: in 2024 roofers died at 15 times the rate of all workers, and their rate has risen by about half since the late 2000s. Deaths per 100,000 full-time equivalent workers, by occupation, every year from 2006 to 2024, from the Bureau of Labor Statistics' Census of Fatal Occupational Injuries.",
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "Public domain: work of the US federal government (Bureau of Labor Statistics). Credit: US Bureau of Labor Statistics, Census of Fatal Occupational Injuries and Current Population Survey.",
+      "path": "https://www.bls.gov/opub/copyright-information.htm"
+    }
+  ],
+  "sources": [
+    {
+      "title": "BLS Census of Fatal Occupational Injuries: hours-based fatal injury rates, 2023–2024 tables",
+      "path": "https://www.bls.gov/iif/fatal-injuries-tables.htm"
+    },
+    {
+      "title": "BLS Census of Fatal Occupational Injuries: archived hours-based rate tables, 2006–2022",
+      "path": "https://www.bls.gov/iif/fatal-injuries-tables/archive.htm"
+    },
+    {
+      "title": "BLS, Hours-based fatal injury rates (method)",
+      "path": "https://www.bls.gov/iif/additional-resources/cfoi-hours-based-rates.htm"
+    }
+  ],
+  "status": "structured",
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-13"
+  },
+  "resources": [
+    {
+      "path": "data/fatal-injury-rates-by-occupation.csv",
+      "name": "fatal-injury-rates-by-occupation",
+      "title": "Fatal work injuries, hours worked and fatal injury rate by occupation and year, US civilian workers",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year of the deaths."
+          },
+          {
+            "name": "occupation",
+            "type": "string",
+            "description": "Occupation or occupation group, as named by BLS that year (footnote markers removed). 'All workers' is the table's total row."
+          },
+          {
+            "name": "soc_code",
+            "type": "string",
+            "description": "Standard Occupational Classification code(s) as given by BLS. Published from 2017 only; empty before."
+          },
+          {
+            "name": "soc_version",
+            "type": "string",
+            "description": "SOC edition the occupations follow that year: 2000 (2006–2010), 2010 (2011–2018) or 2018 (2019 on)."
+          },
+          {
+            "name": "level",
+            "type": "integer",
+            "description": "Place in BLS's hierarchy: 0 all workers, 1 broad groups (e.g. service occupations), 2 major groups, 3 and 4 detailed occupations, taken from the table's indentation."
+          },
+          {
+            "name": "fatal_injuries",
+            "type": "integer",
+            "description": "Number of fatal work injuries. In these tables to 2018 only; empty from 2019, when BLS dropped the count from the rate table."
+          },
+          {
+            "name": "hours_worked_millions",
+            "type": "number",
+            "unit": "millions of hours",
+            "description": "Total hours worked by the occupation, from the Current Population Survey. Rounded to the nearest 100 million from 2019. Empty for fishing and hunting workers in 2023, shown by BLS as under 50 million."
+          },
+          {
+            "name": "fatal_injury_rate",
+            "type": "number",
+            "unit": "deaths per 100,000 full-time equivalent workers",
+            "description": "Fatal work injuries per 100,000 full-time equivalent workers (a full-time worker is 2,000 hours a year), as published."
+          },
+          {
+            "name": "margin_of_error",
+            "type": "number",
+            "unit": "deaths per 100,000 full-time equivalent workers",
+            "description": "BLS margin of error on the rate, from the sampling error in CPS hours. Published from 2016; empty before."
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "occupation"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "roofers-vs-all-workers",
+      "title": "Roofers die at work at 15 times the rate of all workers, and their rate has risen by half since the late 2000s",
+      "description": "Fatal work injuries per 100,000 full-time equivalent workers, United States.",
+      "resources": [
+        "fatal-injury-rates-by-occupation"
+      ],
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 50,
+        "x": {
+          "tickFormat": "d",
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "domain": [
+            0,
+            65
+          ],
+          "label": "Deaths per 100,000 full-time workers"
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "fatal_injury_rate",
+            "filter": [
+              {
+                "field": "occupation",
+                "eq": "Roofers"
+              }
+            ],
+            "stroke": "#111827",
+            "sort": "year"
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "fatal_injury_rate",
+            "filter": [
+              {
+                "field": "occupation",
+                "eq": "All workers"
+              }
+            ],
+            "stroke": "#8b929d",
+            "sort": "year"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2024,
+                "fatal_injury_rate": 48.7,
+                "label": "Roofers 48.7"
+              }
+            ],
+            "x": "year",
+            "y": "fatal_injury_rate",
+            "text": "label",
+            "fontSize": 11,
+            "textAnchor": "end",
+            "dy": -10
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2024,
+                "fatal_injury_rate": 3.3,
+                "label": "All workers 3.3"
+              }
+            ],
+            "x": "year",
+            "y": "fatal_injury_rate",
+            "text": "label",
+            "fontSize": 11,
+            "textAnchor": "end",
+            "dy": -10
+          }
+        ]
+      }
+    }
+  ]
+}
