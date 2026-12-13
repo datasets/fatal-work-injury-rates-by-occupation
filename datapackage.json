@@ -159,7 +159,7 @@
             "text": "label",
             "fontSize": 11,
             "textAnchor": "end",
-            "dy": -10
+            "dy": 18
           },
           {
             "type": "text",
