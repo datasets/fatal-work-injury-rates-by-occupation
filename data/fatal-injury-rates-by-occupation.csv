@@ -836,84 +836,84 @@ year,occupation,soc_code,soc_version,level,fatal_injuries,hours_worked_millions,
 2017,Industrial truck and tractor operators,53-7051,2010,3,34,1253,5.4,0.4
 2017,"Laborers and freight, stock, and material movers, hand",53-7062,2010,3,106,3433,6.1,0.3
 2017,Refuse and recyclable material collectors,53-7081,2010,3,30,172,35,7.5
-2018,All workers,,2010,0,5250,292528,3.5,0.01
-2018,"Management, professional, and related occupations","11, 13, 15, 17, 19, 21, 23, 25, 27, 29",2010,1,686,121203,1.1,0.01
-2018,"Management, business, and financial operations occupations","11, 13",2010,2,425,53086,1.6,0.02
-2018,Management occupations,11-0000,2010,3,387,38148,2.0,0.03
-2018,"Farmers, ranchers, and other agricultural managers",11-9013,2010,4,257,2066,24.7,2.14
-2018,Construction managers,11-9021,2010,4,8,2160,0.7,0.04
-2018,Food service managers,11-9051,2010,4,16,2708,1.2,0.06
-2018,"Property, real estate, and community association managers",11-9141,2010,4,17,1280,2.7,0.22
-2018,Business and financial operations occupations,13-0000,2010,3,38,14938,0.5,0.01
-2018,Professional and related occupations,"15, 17, 19,  21, 23, 25, 27, 29",2010,2,261,68117,0.7,0.01
-2018,Computer and mathematical occupations,15-0000,2010,3,12,10187,0.2,0.01
-2018,Architecture and engineering occupations,17-0000,2010,3,30,6656,0.9,0.03
-2018,"Life, physical, and social science occupations",19-0000,2010,3,18,2957,1.1,0.06
-2018,Community and social service occupations,21-0000,2010,3,23,5000,0.8,0.03
-2018,Legal occupations,23-0000,2010,3,15,3894,0.8,0.04
-2018,"Education, training, and library occupations",25-0000,2010,3,27,15792,0.3,0.01
+2018,All workers,,2010,0,5250,292528,3.5,0.0
+2018,"Management, professional, and related occupations","11, 13, 15, 17, 19, 21, 23, 25, 27, 29",2010,1,686,121203,1.1,0.0
+2018,"Management, business, and financial operations occupations","11, 13",2010,2,425,53086,1.6,0.0
+2018,Management occupations,11-0000,2010,3,387,38148,2.0,0.0
+2018,"Farmers, ranchers, and other agricultural managers",11-9013,2010,4,257,2066,24.7,2.1
+2018,Construction managers,11-9021,2010,4,8,2160,0.7,0.0
+2018,Food service managers,11-9051,2010,4,16,2708,1.2,0.1
+2018,"Property, real estate, and community association managers",11-9141,2010,4,17,1280,2.7,0.2
+2018,Business and financial operations occupations,13-0000,2010,3,38,14938,0.5,0.0
+2018,Professional and related occupations,"15, 17, 19,  21, 23, 25, 27, 29",2010,2,261,68117,0.7,0.0
+2018,Computer and mathematical occupations,15-0000,2010,3,12,10187,0.2,0.0
+2018,Architecture and engineering occupations,17-0000,2010,3,30,6656,0.9,0.0
+2018,"Life, physical, and social science occupations",19-0000,2010,3,18,2957,1.1,0.1
+2018,Community and social service occupations,21-0000,2010,3,23,5000,0.8,0.0
+2018,Legal occupations,23-0000,2010,3,15,3894,0.8,0.0
+2018,"Education, training, and library occupations",25-0000,2010,3,27,15792,0.3,0.0
 2018,"Arts, design, entertainment, sports, and media occupations",27-0000,2010,3,71,5836,2.3,0.1
-2018,"Athletes, coaches, umpires, and related workers",27-2020,2010,4,22,530,7.6,0.83
-2018,Healthcare practitioners and technical occupations,29-0000,2010,3,65,17796,0.7,0.01
-2018,Registered nurses,29-1141,2010,4,13,5850,0.4,0.01
-2018,Emergency medical technicians and paramedics,29-2041,2010,4,16,493,6.5,0.87
-2018,Service occupations,"31, 33, 35, 37, 39",2010,1,815,45672,3.4,0.05
-2018,Healthcare support occupations,31-0000,2010,2,32,6374,1.0,0.04
-2018,Protective service occupations,33-0000,2010,2,270,6583,7.4,0.25
-2018,Firefighters,33-2011,2010,3,32,833,3.4,0.37
-2018,Police and sheriff's patrol officers,33-3051,2010,3,108,1544,13.7,0.98
+2018,"Athletes, coaches, umpires, and related workers",27-2020,2010,4,22,530,7.6,0.8
+2018,Healthcare practitioners and technical occupations,29-0000,2010,3,65,17796,0.7,0.0
+2018,Registered nurses,29-1141,2010,4,13,5850,0.4,0.0
+2018,Emergency medical technicians and paramedics,29-2041,2010,4,16,493,6.5,0.9
+2018,Service occupations,"31, 33, 35, 37, 39",2010,1,815,45672,3.4,0.0
+2018,Healthcare support occupations,31-0000,2010,2,32,6374,1.0,0.0
+2018,Protective service occupations,33-0000,2010,2,270,6583,7.4,0.3
+2018,Firefighters,33-2011,2010,3,32,833,3.4,0.4
+2018,Police and sheriff's patrol officers,33-3051,2010,3,108,1544,13.7,1.0
 2018,Security guards and gaming surveillance officers,33-9030,2010,3,58,1819,6.4,0.4
-2018,Food preparation and serving related occupations,35-0000,2010,2,100,12907,1.5,0.04
-2018,Supervisors of food preparation and serving workers,35-1010,2010,3,22,1958,2.2,0.15
-2018,Building and grounds cleaning and maintenance occupations,37-0000,2010,2,350,9992,6.8,0.19
-2018,"First-line supervisors of landscaping, lawn service, and groundskeeping workers",37-1012,2010,3,48,475,20.2,2.73
-2018,Janitors and building cleaners,"37-2011, 37-2019",2010,3,51,4033,2.5,0.12
-2018,Grounds maintenance workers,37-3010,2010,3,225,2333,18.6,1.03
-2018,Personal care and service occupations,39-0000,2010,2,63,9817,1.2,0.03
-2018,Sales and office occupations,"41, 43",2010,1,310,60350,1.0,0.01
-2018,Sales and related occupations,41-0000,2010,2,241,28738,1.7,0.03
-2018,First-line supervisors of retail sales workers,41-1011,2010,3,79,6894,2.3,0.08
-2018,First-line supervisors of non-retail sales workers,41-1012,2010,3,23,2660,1.7,0.09
-2018,Cashiers (including gaming change persons and booth cashiers ),41-2010,2010,3,47,4510,2.1,0.08
-2018,Retail salespersons,41-2031,2010,3,46,5270,1.7,0.06
-2018,Office and administrative support occupations,43-0000,2010,2,69,31611,0.4,0.01
-2018,"Natural resources, construction, and maintenance occupations","45, 47, 49",2010,1,1685,28854,11.6,0.18
-2018,"Farming, fishing, and forestry occupations",45-0000,2010,2,262,2223,22.8,2.55
-2018,Miscellaneous agricultural workers,45-2090,2010,3,157,1646,18.0,2.41
-2018,Fishers and related fishing workers,45-3011,2010,3,30,78,77.4,23.89
-2018,Logging workers,45-4020,2010,3,56,115,97.6,26.76
-2018,Construction and extraction occupations,47-0000,2010,2,1003,16397,12.2,0.27
-2018,First-line supervisors of construction trades and extraction workers,47-1011,2010,3,144,1371,21.0,1.56
-2018,Carpenters,47-2031,2010,3,86,2610,6.6,0.36
+2018,Food preparation and serving related occupations,35-0000,2010,2,100,12907,1.5,0.0
+2018,Supervisors of food preparation and serving workers,35-1010,2010,3,22,1958,2.2,0.1
+2018,Building and grounds cleaning and maintenance occupations,37-0000,2010,2,350,9992,6.8,0.2
+2018,"First-line supervisors of landscaping, lawn service, and groundskeeping workers",37-1012,2010,3,48,475,20.2,2.7
+2018,Janitors and building cleaners,"37-2011, 37-2019",2010,3,51,4033,2.5,0.1
+2018,Grounds maintenance workers,37-3010,2010,3,225,2333,18.6,1.0
+2018,Personal care and service occupations,39-0000,2010,2,63,9817,1.2,0.0
+2018,Sales and office occupations,"41, 43",2010,1,310,60350,1.0,0.0
+2018,Sales and related occupations,41-0000,2010,2,241,28738,1.7,0.0
+2018,First-line supervisors of retail sales workers,41-1011,2010,3,79,6894,2.3,0.1
+2018,First-line supervisors of non-retail sales workers,41-1012,2010,3,23,2660,1.7,0.1
+2018,Cashiers (including gaming change persons and booth cashiers ),41-2010,2010,3,47,4510,2.1,0.1
+2018,Retail salespersons,41-2031,2010,3,46,5270,1.7,0.1
+2018,Office and administrative support occupations,43-0000,2010,2,69,31611,0.4,0.0
+2018,"Natural resources, construction, and maintenance occupations","45, 47, 49",2010,1,1685,28854,11.6,0.2
+2018,"Farming, fishing, and forestry occupations",45-0000,2010,2,262,2223,22.8,2.5
+2018,Miscellaneous agricultural workers,45-2090,2010,3,157,1646,18.0,2.4
+2018,Fishers and related fishing workers,45-3011,2010,3,30,78,77.4,23.9
+2018,Logging workers,45-4020,2010,3,56,115,97.6,26.8
+2018,Construction and extraction occupations,47-0000,2010,2,1003,16397,12.2,0.3
+2018,First-line supervisors of construction trades and extraction workers,47-1011,2010,3,144,1371,21.0,1.6
+2018,Carpenters,47-2031,2010,3,86,2610,6.6,0.4
 2018,Construction laborers,47-2061,2010,3,259,3977,13.0,0.6
-2018,Operating engineers and other construction equipment operators,47-2073,2010,3,39,739,10.6,1.21
-2018,Electricians,47-2111,2010,3,80,1823,8.8,0.64
-2018,"Painters, construction and maintenance",47-2141,2010,3,29,1097,5.3,0.46
-2018,"Pipelayers, plumbers, pipefitters, and steamfitters",47-2150,2010,3,37,1313,5.6,0.45
-2018,Roofers,47-2181,2010,3,96,369,51.5,8.42
+2018,Operating engineers and other construction equipment operators,47-2073,2010,3,39,739,10.6,1.2
+2018,Electricians,47-2111,2010,3,80,1823,8.8,0.6
+2018,"Painters, construction and maintenance",47-2141,2010,3,29,1097,5.3,0.5
+2018,"Pipelayers, plumbers, pipefitters, and steamfitters",47-2150,2010,3,37,1313,5.6,0.5
+2018,Roofers,47-2181,2010,3,96,369,51.5,8.4
 2018,Structural iron and steel workers,47-2221,2010,3,15,127,23.6,5.8
-2018,"Helpers, construction trades",47-3010,2010,3,11,139,15.8,3.84
-2018,Mining machine operators,47-5040,2010,3,9,163,11.0,2.84
+2018,"Helpers, construction trades",47-3010,2010,3,11,139,15.8,3.8
+2018,Mining machine operators,47-5040,2010,3,9,163,11.0,2.8
 2018,Other extraction workers,"47-5051, 47-5099",2010,3,5,118,8.5,2.6
-2018,"Installation, maintenance, and repair occupations",49-0000,2010,2,420,10234,8.2,0.21
-2018,"First-line supervisors of mechanics, installers, and repairers",49-1011,2010,3,46,608,15.1,1.83
-2018,Automotive service technicians and mechanics,49-3023,2010,3,58,1835,6.1,0.39
-2018,Bus and truck mechanics and diesel engine specialists,49-3031,2010,3,39,819,9.5,0.97
-2018,"Heating, air conditioning, and refrigeration mechanics and installers",49-9021,2010,3,40,943,8.5,0.78
-2018,"Industrial machinery installation, repair, and maintenance workers",49-9040,2010,3,27,1090,5.0,0.46
-2018,Electrical power-line installers and repairers,49-9051,2010,3,29,301,19.3,3.51
-2018,Telecommunications line installers and repairers,49-9052,2010,3,10,431,4.6,0.63
-2018,"Maintenance and repair workers, general",49-9071,2010,3,64,1022,12.5,0.95
-2018,"Production, transportation, and material moving occupations","51, 53",2010,1,1668,36448,9.1,0.17
-2018,Production occupations,51-0000,2010,2,225,17350,2.6,0.07
+2018,"Installation, maintenance, and repair occupations",49-0000,2010,2,420,10234,8.2,0.2
+2018,"First-line supervisors of mechanics, installers, and repairers",49-1011,2010,3,46,608,15.1,1.8
+2018,Automotive service technicians and mechanics,49-3023,2010,3,58,1835,6.1,0.4
+2018,Bus and truck mechanics and diesel engine specialists,49-3031,2010,3,39,819,9.5,1.0
+2018,"Heating, air conditioning, and refrigeration mechanics and installers",49-9021,2010,3,40,943,8.5,0.8
+2018,"Industrial machinery installation, repair, and maintenance workers",49-9040,2010,3,27,1090,5.0,0.5
+2018,Electrical power-line installers and repairers,49-9051,2010,3,29,301,19.3,3.5
+2018,Telecommunications line installers and repairers,49-9052,2010,3,10,431,4.6,0.6
+2018,"Maintenance and repair workers, general",49-9071,2010,3,64,1022,12.5,1.0
+2018,"Production, transportation, and material moving occupations","51, 53",2010,1,1668,36448,9.1,0.2
+2018,Production occupations,51-0000,2010,2,225,17350,2.6,0.1
 2018,First-line supervisors of production and operating workers,51-1011,2010,3,26,1809,2.9,0.2
 2018,"Welding, soldering, and brazing workers",51-4120,2010,3,42,1344,6.2,0.5
-2018,Transportation and material moving occupations,53-0000,2010,2,1443,19099,15.0,0.34
-2018,Aircraft pilots and flight engineers,53-2010,2010,3,70,221,58.9,12.38
-2018,Driver/sales workers and truck drivers,53-3030,2010,3,966,7404,26.0,0.86
+2018,Transportation and material moving occupations,53-0000,2010,2,1443,19099,15.0,0.3
+2018,Aircraft pilots and flight engineers,53-2010,2010,3,70,221,58.9,12.4
+2018,Driver/sales workers and truck drivers,53-3030,2010,3,966,7404,26.0,0.9
 2018,Taxi drivers and chauffeurs,53-3041,2010,3,47,1348,6.7,0.5
-2018,Industrial truck and tractor operators,53-7051,2010,3,44,1289,6.8,0.58
-2018,"Laborers and freight, stock, and material movers, hand",53-7062,2010,3,113,3838,5.8,0.28
+2018,Industrial truck and tractor operators,53-7051,2010,3,44,1289,6.8,0.6
+2018,"Laborers and freight, stock, and material movers, hand",53-7062,2010,3,113,3838,5.8,0.3
 2018,Refuse and recyclable material collectors,53-7081,2010,3,37,167,44.3,10.2
 2019,All workers,,2018,0,,296600,3.5,0.01
 2019,"Management, professional, and related occupations","11, 13, 15, 17, 19, 21, 23, 25, 27, 29",2018,1,,125100,1,0.01

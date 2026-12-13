@@ -1,37 +1,37 @@
-Loggers, fishers and roofers are the most likely Americans to be killed at work. In 2024 roofers died at 15 times the rate of all workers, and their rate has risen by about half since the late 2000s. Deaths per 100,000 full-time equivalent workers, by occupation, every year from 2006 to 2024, from the Bureau of Labor Statistics' Census of Fatal Occupational Injuries (CFOI).
+Loggers, fishers and roofers have the highest rates of death at work in the US. In 2024 roofers died at 15 times the rate of all workers, and their rate has risen by about a third since the early 2010s. Deaths per 100,000 full-time equivalent workers, by occupation, every year from 2006 to 2024, from the Bureau of Labor Statistics' Census of Fatal Occupational Injuries (CFOI).
 
 This is a frozen snapshot of the BLS tables as retrieved on 13 December 2026. The 2024 figures, released in February 2026, are the latest.
 
 ## What stands out
 
-In 2024, 110 of every 100,000 full-time loggers were killed at work, along with 89 fishers and hunters and 49 roofers. The rate for all workers was 3.3. Firefighters, at 4.0, were close to the average.
+In 2024 loggers died at work at a rate of 110 per 100,000 full-time equivalent workers, fishers and hunters at 89 and roofers at 49, the three highest rates BLS published. The rate for all workers was 3.3. Firefighters, at 4.0, were close to the average.
 
-Roofing has become more dangerous. Roofers' fatal injury rate averaged 34 per 100,000 in 2006–2010 and 53 in 2020–2024, a rise of about half, while the rate for all workers fell slightly, from 3.8 to 3.5.
+Roofing has become more dangerous. Roofers' fatal injury rate averaged 40 per 100,000 in 2011–2015 and 53 in 2020–2024, a rise of about a third, while the rate for all workers stayed at about 3.5.
 
 ## Data
 
 ### data/fatal-injury-rates-by-occupation.csv
 
-One row per occupation and year (1,373 rows; 60 to 79 occupations and groups a year, plus all workers).
+One row per occupation and year (1,373 rows; 60 to 78 occupations and groups a year, plus all workers).
 
 - `year`: calendar year of the deaths.
 - `occupation`: occupation or occupation group, named as BLS named it that year. "All workers" is the table's total row.
 - `soc_code`: Standard Occupational Classification code(s), as BLS gives them. Published from 2017 only.
 - `soc_version`: the SOC edition that year: 2000 (2006–2010), 2010 (2011–2018) or 2018 (2019 on).
-- `level`: place in BLS's hierarchy, from the table's indentation: 0 all workers, 1 broad groups (such as service occupations), 2 major groups (such as protective service), 3 and 4 detailed occupations (such as firefighters).
-- `fatal_injuries`: number of deaths. In these tables to 2018 only.
+- `level`: indentation depth in BLS's table: 0 all workers, 1 the five broad groups (such as service occupations), and deeper levels for rows nested under the row above. Depth is not a consistent SOC rank: management occupations (a SOC major group) sit at level 3, as do roofers (a detailed occupation).
+- `fatal_injuries`: number of deaths, as published, before the exclusions applied to the rates (see Who is counted). In these tables to 2018 only.
 - `hours_worked_millions`: total hours worked in the occupation, in millions, from the Current Population Survey. Rounded to the nearest 100 million from 2019.
 - `fatal_injury_rate`: deaths per 100,000 full-time equivalent workers, where a full-time worker works 2,000 hours a year. BLS calculates it as deaths ÷ hours worked × 200,000,000.
 - `margin_of_error`: BLS's margin of error on the rate, from sampling error in the survey hours. Published from 2016.
 
-Values are as published. The 2018 table stores unrounded figures; they are rounded here to the precision BLS displays (rate to one decimal place, hours to whole millions, margin of error to two decimals).
+Values are as published. The 2018 table stores unrounded figures; they are rounded here to the precision BLS displays (rate and margin of error to one decimal place, hours to whole millions).
 
 ## How to read it
 
 - **Only selected occupations.** Each year BLS lists the major groups and the detailed occupations with enough deaths and hours to publish a rate, so some appear only in some years. Firefighters, for example, appear in 2017, 2018 and 2024.
 - **Small occupations swing.** Logging and fishing employ about 100 million hours a year each (50,000 full-time workers), so a handful of deaths moves the rate a lot. Use the margin of error, or average over several years, before reading much into one year.
-- **Occupation definitions change** with each SOC edition, in 2011 and 2019. Roofers (47-2181) are defined the same way throughout; for groups, check `soc_version` before comparing across those years.
-- **Who is counted.** Civilian workers aged 16 and over, employees and self-employed. Hours come from the CPS, which excludes the military and volunteers; deaths in those groups are left out of the rates.
+- **Occupation definitions change** with each SOC edition, in 2011 and 2019; check `soc_version` before comparing across those years. Roofers keep the code 47-2181, but from 2011 solar panel installers were moved out of the category, which is why the roofing trend above starts in 2011.
+- **Who is counted.** The rates cover civilian workers aged 16 and over, employees and self-employed. Hours come from the CPS, which excludes the military and volunteers, so deaths of workers under 16, volunteers and resident military are left out of the rates. The `fatal_injuries` counts include them, so counts ÷ hours does not exactly reproduce the rates.
 - Rates for 2006 and 2007 were computed on the hours basis after BLS moved to it with 2008 data; BLS corrected some 2006–2015 rates in 2016, and these files contain the corrected figures.
 
 ## Source and licence

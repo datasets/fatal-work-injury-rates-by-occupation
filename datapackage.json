@@ -1,7 +1,7 @@
 {
   "name": "fatal-work-injury-rates-by-occupation",
   "title": "US fatal work injury rates by occupation, 2006–2024",
-  "description": "Loggers, fishers and roofers are the most likely Americans to be killed at work: in 2024 roofers died at 15 times the rate of all workers, and their rate has risen by about half since the late 2000s. Deaths per 100,000 full-time equivalent workers, by occupation, every year from 2006 to 2024, from the Bureau of Labor Statistics' Census of Fatal Occupational Injuries.",
+  "description": "Loggers, fishers and roofers have the highest rates of death at work in the US: in 2024 roofers died at 15 times the rate of all workers, and their rate has risen by about a third since the early 2010s. Deaths per 100,000 full-time equivalent workers, by occupation, every year from 2006 to 2024, from the Bureau of Labor Statistics' Census of Fatal Occupational Injuries.",
   "licenses": [
     {
       "name": "US-PD",
@@ -61,12 +61,12 @@
           {
             "name": "level",
             "type": "integer",
-            "description": "Place in BLS's hierarchy: 0 all workers, 1 broad groups (e.g. service occupations), 2 major groups, 3 and 4 detailed occupations, taken from the table's indentation."
+            "description": "Indentation depth in BLS's table: 0 all workers, 1 the five broad groups, deeper levels for rows nested under the row above. Not a consistent SOC rank."
           },
           {
             "name": "fatal_injuries",
             "type": "integer",
-            "description": "Number of fatal work injuries. In these tables to 2018 only; empty from 2019, when BLS dropped the count from the rate table."
+            "description": "Number of fatal work injuries as published, before excluding workers under 16, volunteers and resident military (excluded from the rates). In these tables to 2018 only; empty from 2019, when BLS dropped the count from the rate table."
           },
           {
             "name": "hours_worked_millions",
@@ -97,7 +97,7 @@
   "views": [
     {
       "name": "roofers-vs-all-workers",
-      "title": "Roofers die at work at 15 times the rate of all workers, and their rate has risen by half since the late 2000s",
+      "title": "Roofers die at work at 15 times the rate of all workers, and their rate has risen by a third since the early 2010s",
       "description": "Fatal work injuries per 100,000 full-time equivalent workers, United States.",
       "resources": [
         "fatal-injury-rates-by-occupation"

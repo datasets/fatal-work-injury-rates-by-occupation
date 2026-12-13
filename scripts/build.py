@@ -54,7 +54,7 @@ for year in range(2006, 2025):
         # 2018's table stores unrounded values; round to the precision BLS displays
         hours = round(hours) if hours is not None and year == 2018 else hours
         rate = round(rate, 1) if rate is not None else None
-        moe = round(moe, 2) if moe is not None else None
+        moe = (round(moe, 1) if year == 2018 else round(moe, 2)) if moe is not None else None
         if hours is None and rate is None and deaths is None:
             continue  # section label ("Civilian Occupations") or blank
         rows.append({
