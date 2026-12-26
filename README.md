@@ -28,7 +28,7 @@ Values are as published. The 2018 table stores unrounded figures; they are round
 
 ## How to read it
 
-- **Only selected occupations.** Each year BLS lists the major groups and the detailed occupations with enough deaths and hours to publish a rate, so some appear only in some years. Firefighters, for example, appear in 2017, 2018 and 2024.
+- **Only selected occupations.** Each year BLS lists the major groups and the detailed occupations with enough deaths and hours to publish a rate, so some appear only in some years. Firefighters, for example, appear every year from 2006 to 2011, then in 2013, 2015 to 2018 and 2024. BLS spelled them "Fire fighters" until 2016, so search for both.
 - **Small occupations swing.** Logging and fishing employ about 100 million hours a year each (50,000 full-time workers), so a handful of deaths moves the rate a lot. Use the margin of error, or average over several years, before reading much into one year.
 - **Occupation definitions change** with each SOC edition, in 2011 and 2019; check `soc_version` before comparing across those years. Roofers keep the code 47-2181, but from 2011 solar panel installers were moved out of the category, which is why the roofing trend above starts in 2011.
 - **Who is counted.** The rates cover civilian workers aged 16 and over, employees and self-employed. Hours come from the CPS, which excludes the military and volunteers, so deaths of workers under 16, volunteers and resident military are left out of the rates. The `fatal_injuries` counts include them, so counts ÷ hours does not exactly reproduce the rates.
